@@ -1,0 +1,71 @@
+[
+  {
+    "title": "The Tortured Poets Department",
+    "artist": "Taylor Swift",
+    "genre": "Synth Pop",
+    "cover": "images/ttpd.png"
+  },
+
+  {
+    "title": "Rumours",
+    "artist": "Fleetwood Mac",
+    "genre": "Rock",
+    "cover": "images/rumours.jpg"
+  },
+
+  {
+    "title": "hickey",
+    "artist": "Royel Otis",
+    "genre": "Indie Pop",
+    "cover": "images/hickey.png"
+  },
+
+  {
+    "title": "Cheap Seats",
+    "artist": "Alabama",
+    "genre": "Country",
+    "cover": "images/cheap_seats.jpg"
+  },
+
+  {
+    "title": "Breathe",
+    "artist": "Faith Hill",
+    "genre": "Country",
+    "cover": "images/breathe.jpg"
+  },
+
+  {
+    "title": "Hell Freezes Over",
+    "artist": "Eagles",
+    "genre": "Rock",
+    "cover": "images/hell_freezes_over.jpg"
+  },
+
+  {
+    "title": "No Brakes",
+    "artist": "The Smooths",
+    "genre": "Ska",
+    "cover": "images/no_brakes.jpg"
+  },
+
+  {
+    "title": "Divine Discontent",
+    "artist": "Sixpence None The Richer",
+    "genre": "Pop Rock",
+    "cover": "images/divine_discontent.jpg"
+  },
+
+  {
+    "title": "Born To Run",
+    "artist": "Bruce Springsteen",
+    "genre": "Country",
+    "cover": "images/born_to_run.jpg"
+  },
+
+  {
+    "title": "The Other Side of the Mirror",
+    "artist": "Stevie Nicks",
+    "genre": "Rock",
+    "cover": "images/the_other_side_of_the_mirror.png"
+  }
+]
