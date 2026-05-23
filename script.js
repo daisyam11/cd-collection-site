@@ -1,13 +1,40 @@
+let allAlbums = [];
+
 async function loadAlbums() {
 
   const response = await fetch("albums.json");
-  const albums = await response.json();
+  allAlbums = await response.json();
+
+  displayAlbums(allAlbums);
+
+  const searchBar = document.getElementById("search-bar");
+
+  searchBar.addEventListener("input", () => {
+
+    const searchText = searchBar.value.toLowerCase();
+
+    const filteredAlbums = allAlbums.filter(album =>
+      album.title.toLowerCase().includes(searchText) ||
+      album.artist.toLowerCase().includes(searchText) ||
+      album.genre.toLowerCase().includes(searchText)
+    );
+
+    displayAlbums(filteredAlbums);
+
+  });
+
+}
+
+function displayAlbums(albums) {
 
   const container = document.getElementById("album-container");
+
+  container.innerHTML = "";
 
   albums.forEach(album => {
 
     const card = document.createElement("div");
+
     card.classList.add("album-card");
 
     card.innerHTML = `
@@ -20,6 +47,7 @@ async function loadAlbums() {
     container.appendChild(card);
 
   });
+
 }
 
 loadAlbums();
